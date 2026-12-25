@@ -1,0 +1,14 @@
+[
+    {
+        "userId": 1,
+        "username": "Ali",
+        "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+        "profileImg": "http://localhost:4000/1747040651460avatar-richard.png"
+    },
+    {
+        "userId": 2,
+        "username": "salim",
+        "password": "95c861b14661f832c495dfd8db64668e6ee461463718b009c0f8a89ab0c06311",
+        "profileImg": "http://localhost:4000/1790068621577Farhod.jpg"
+    }
+]
